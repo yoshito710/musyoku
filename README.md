@@ -1,1 +1,1 @@
-# musyoku
+#ChatGPT
